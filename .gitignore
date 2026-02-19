@@ -1,0 +1,14 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+
+# Optional but recommended
+.env
+.DS_Store
+
+
+# Logs
+repl.log
+*.log
